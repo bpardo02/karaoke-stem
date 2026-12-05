@@ -1,0 +1,7 @@
+yt-dlp
+demucs
+librosa
+soundfile
+numpy
+gradio
+faster-whisper
